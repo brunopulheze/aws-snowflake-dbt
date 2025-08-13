@@ -1,0 +1,16 @@
+version: 2
+
+models:
+  - name: stg_client_type
+    description: "Cleaned and standardized client type data"
+    columns:
+      - name: type_id
+        description: "Unique identifier for each client type"
+        tests:
+          - unique
+          - not_null
+      - name: type_name
+        description: "Name of the client type"
+        tests:
+          - not_null
+      
