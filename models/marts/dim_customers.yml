@@ -1,0 +1,39 @@
+version: 2
+
+models:
+  - name: dim_customers
+    description: "Cleaned and standardized customer data"
+    columns:
+      - name: customer_id
+        description: "Unique identifier for each customer"
+        tests:
+          - unique
+          - not_null
+      - name: customer_name
+        description: "Name of the customer"
+        tests:
+          - not_null
+      - name: email
+        description: "Email address of the customer"
+        tests:
+          - not_null
+      - name: phone_number
+        description: "Phone number of the customer"
+        tests:
+          - not_null
+      - name: address
+        description: "Physical address of the customer"
+        tests:
+          - not_null
+      - name: customer_type
+        description: "Name of the customer type"
+        tests:
+          - not_null
+      - name: customer_status
+        description: "Name of the customer status"
+        tests:
+          - not_null
+      - name: registration_date
+        description: "Date when the customer registered"
+        tests:
+          - not_null

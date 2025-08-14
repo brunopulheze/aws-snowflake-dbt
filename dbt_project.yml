@@ -32,10 +32,6 @@ clean-targets:         # directories to be removed by `dbt clean`
 models:
   ecommerce:
     # Config indicated by + and applies to all files under models/ecommerce/
-    staging:
-      +database: snowflake_learning_db
-      +schema: staging
-      +materialized: view
     marts:
       +database: snowflake_learning_db
       +schema: analytics

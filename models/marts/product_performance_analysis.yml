@@ -1,0 +1,36 @@
+version: 2
+
+models:
+  - name: product_performance_analysis
+    description: "Dashboard for product performance metrics"
+    columns:
+      - name: product_category
+        description: "Category of the product"
+        tests:
+          - not_null
+      - name: month
+        description: "Month of the sales"
+        tests:
+          - not_null
+      - name: total_revenue
+        description: "Total revenue generated from sales"
+        tests:
+          - not_null
+      - name: total_quantity
+        description: "Total quantity sold"
+        tests:
+          - not_null
+      - name: avg_price_unit
+        description: "Average price per unit sold"
+        tests:
+          - not_null
+      - name: unique_customers_per_category
+        description: "Unique customers per category"
+        tests:
+          - not_null
+      - name: prev_month_revenue
+        description: "Revenue generated from sales in the previous month"
+      - name: mom_change
+        description: "Month-over-month change in revenue"
+
+      

@@ -1,0 +1,35 @@
+version: 2
+
+models:
+  - name: fact_sales_external
+    description: "Sales data aggregated by month, customer type, and product category"
+    columns:
+      - name: sales_month
+        description: "Month when the sales occurred"
+        tests:
+          - not_null
+      - name: customer_type
+        description: "Type of the customer"
+        tests:
+          - not_null
+      - name: product_category
+        description: "Category of the product sold"
+        tests:
+          - not_null
+      - name: number_of_orders
+        description: "Number of orders placed by the customer"
+        tests:
+          - not_null
+      - name: total_revenue
+        description: "Total revenue generated from the customer"
+        tests:
+          - not_null
+      - name: avg_order_value
+        description: "Average order value for the customer"
+        tests:
+          - not_null
+      - name: total_quantity
+        description: "Total quantity of products sold"
+        tests:
+          - not_null
+      

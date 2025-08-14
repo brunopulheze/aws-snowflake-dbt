@@ -1,11 +1,11 @@
 version: 2
 
 models:
-  - name: stg_payment_method
-    description: "Cleaned and standardized payment method data"
+  - name: dim_payments
+    description: "Cleaned and standardized payment data"
     columns:
       - name: payment_id
-        description: "Unique identifier for each payment method"
+        description: "Unique identifier for each payment"
         tests:
           - unique
           - not_null
@@ -13,3 +13,4 @@ models:
         description: "Name of the payment method"
         tests:
           - not_null
+      

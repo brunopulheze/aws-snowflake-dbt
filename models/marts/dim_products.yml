@@ -1,7 +1,7 @@
 version: 2
 
 models:
-  - name: stg_product
+  - name: dim_products
     description: "Cleaned and standardized product data"
     columns:
       - name: product_id
@@ -21,3 +21,4 @@ models:
         description: "Price of the product"
         tests:
           - not_null
+      

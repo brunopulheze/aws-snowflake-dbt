@@ -1,0 +1,27 @@
+version: 2
+
+models:
+  - name: dim_customers_anonymous
+    description: "Hashed customer name and email address for anonymous customers"
+    columns:
+      - name: customer_name_hash
+        description: "Hashed name of the customer"
+        tests:
+          - not_null
+      - name: email_hash
+        description: "Hashed email address of the customer"
+        tests:
+          - not_null
+      - name: customer_type
+        description: "Type of the customer"
+        tests:
+          - not_null
+      - name: customer_status
+        description: "Status of the customer"
+        tests:
+          - not_null
+      - name: registration_date
+        description: "Date when the customer registered"
+        tests:
+          - not_null
+      

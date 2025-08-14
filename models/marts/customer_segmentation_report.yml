@@ -1,0 +1,24 @@
+version: 2
+
+models:
+  - name: customer_segmentation_report
+    description: "Dashboard for customer segmentation metrics"
+    columns:
+      - name: customer_type
+        description: "Type of customer (e.g., new, returning)"
+        tests:
+          - not_null
+      - name: customer_status
+        description: "Status of the customer (e.g., active, inactive)"
+        tests:
+          - not_null
+      - name: registration_quarter
+        description: "Quarter in which the customer registered"
+        tests:
+          - not_null
+      - name: orders_per_customer
+        description: "Average number of orders per customer"
+        tests:
+          - not_null
+      - name: avg_days_between_orders
+        description: "Average days between orders"
